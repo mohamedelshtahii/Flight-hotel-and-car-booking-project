@@ -1,4 +1,4 @@
-✈️ Project X – Flight Booking System (C++ Console App)
+✈️ Project 703 – Flight Booking System (C++ Console App)
 A fully interactive console-based flight booking system written in C++.
 It supports one-way / round-trip, cabin classes, seat selection, meal booking, pricing rules for adults/children/infants, ticket generation, admin logging, and optional hotel and car rental flows.
 
